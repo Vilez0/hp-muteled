@@ -10415,7 +10415,9 @@ static const struct hda_quirk alc269_fixup_tbl[] = {
 	* This is a placeholder for hp-muteled module
 	* it is filled when building the package
 	*/
-	SND_PCI_QUIRK(0x103c, @MB_ID@, "@PRODUCT_NAME@", ALC245_FIXUP_HP_MUTE_LED_COEFBIT),
+	// SND_PCI_QUIRK(0x103c, @MB_ID@, "@PRODUCT_NAME@", ALC245_FIXUP_HP_MUTE_LED_COEFBIT),
+
+	SND_PCI_QUIRK(0x103c, @MB_ID@, "@PRODUCT_NAME@",, ALC285_FIXUP_HP_GPIO_LED)
 
 	SND_PCI_QUIRK(0x1025, 0x0283, "Acer TravelMate 8371", ALC269_FIXUP_INV_DMIC),
 	SND_PCI_QUIRK(0x1025, 0x029b, "Acer 1810TZ", ALC269_FIXUP_INV_DMIC),
